@@ -49,10 +49,10 @@ Links are resolved via [MusicBrainz](https://musicbrainz.org/) when possible (di
 
 ### From the store
 
-| Browser         | Link                                                                                                                                                                                    |
-| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Google Chrome   | [Chrome Web Store](https://chromewebstore.google.com/detail/streamthenown/gnddlnjdhiajlaobkihmlddfnicoledd)                                                                             |
-| Microsoft Edge  | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/igmcmjogngiaiemihcaokigepnhpfnam)                                                                                      |
+| Browser        | Link                                                                                                        |
+| -------------- | ----------------------------------------------------------------------------------------------------------- |
+| Google Chrome  | [Chrome Web Store](https://chromewebstore.google.com/detail/streamthenown/gnddlnjdhiajlaobkihmlddfnicoledd) |
+| Microsoft Edge | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/igmcmjogngiaiemihcaokigepnhpfnam)          |
 
 ### Manual install (development)
 
